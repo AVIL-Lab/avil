@@ -34,7 +34,7 @@
   - label: Author Registration
     date: '2027-03-05'
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-02-06'
     found: false
     status: 200
@@ -75,7 +75,7 @@
     time: '23:59'
     tz: PT
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-03-01'
     found: false
     status: 200
@@ -123,7 +123,7 @@
     date: '2027-05-14'
     tz: AoE
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-04-16'
     found: true
     status: 200
@@ -171,11 +171,6 @@
     tz: AoE
   - label: Final Decisions
     date: '2027-02-25'
-  site_check:
-    'on': '2026-11-15'
-    date: '2026-11-16'
-    found: false
-    status: 200
 - name: 3DV
   edition: 2028
   category: vision
@@ -311,7 +306,7 @@
     date: '2027-06-05'
     tz: AoE
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-03-05'
     found: true
     status: 200
@@ -334,7 +329,7 @@
     date: '2027-03-24'
     tz: AoE
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2026-12-30'
     found: true
     status: 200
@@ -375,36 +370,55 @@
   rank: A*
   location: Dublin, Ireland
   flag: 🇮🇪
-  dates: May 10-14, 2027
+  dates: May 10 - 14, 2027
   website: https://www2027.thewebconf.org/
   timeline:
-  - label: Full Paper Abstract
+  - label: Abstract Deadline
     date: '2026-10-18'
+    time: '23:59'
     tz: AoE
-  - label: Full Paper Submission
+  - label: Paper Submission
     date: '2026-10-25'
+    time: '23:59'
     tz: AoE
-  - label: Short Paper Abstract
-    date: '2026-11-09'
+  - label: Rebuttal Deadline
+    date: '2026-12-20'
+    time: '23:59'
     tz: AoE
-  - label: Short Paper Submission
-    date: '2026-11-16'
+  - label: Notification
+    date: '2027-01-04'
+    time: '23:59'
     tz: AoE
-  site_check:
-    'on': '2026-11-15'
-    date: '2026-11-16'
-    found: true
-    status: 200
+  note: Dates filled automatically from the ccf-deadlines dataset on 2026-11-22. Confirm on the official site before submitting.
+  source: ccf-deadlines
 - name: ICML
   edition: 2027
   category: aiml
   rank: A*
-  location: South America (city TBA)
-  website: https://icml.cc/
-  note: icml.cc places ICML 2027 in South America. The call for papers and its dates are not out yet.
+  location: Riocentro, Rio de Janeiro, Brazil
+  website: https://icml.cc/Conferences/2027
+  note: Dates filled automatically from the ccf-deadlines dataset on 2026-11-22. Confirm on the official site before submitting.
   timeline:
+  - label: Abstract Deadline
+    date: '2027-01-14'
+    time: '23:59'
+    tz: AoE
   - label: Paper Submission
-    date: tba
+    date: '2027-01-22'
+    time: '23:59'
+    tz: AoE
+  - label: Notification
+    date: '2027-05-03'
+    time: '23:59'
+    tz: AoE
+  flag: 🇧🇷
+  dates: August 2-4, 2027
+  source: ccf-deadlines
+  site_check:
+    'on': '2026-11-22'
+    date: '2027-01-22'
+    found: true
+    status: 200
 - name: IJCAI
   edition: 2027
   category: aiml
@@ -424,7 +438,7 @@
     date: '2027-04-21'
     tz: AoE
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-01-11'
     found: true
     status: 200
@@ -472,7 +486,7 @@
     date: '2027-01-04'
     tz: AoE
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-01-04'
     found: true
     status: 200
@@ -523,7 +537,7 @@
   - label: Acceptance Notification
     date: '2027-06-02'
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-02-09'
     found: true
     status: 200
@@ -597,7 +611,7 @@
     date: '2027-05-03'
     tz: AoE
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-01-29'
     found: true
     status: 200
@@ -619,7 +633,7 @@
   - label: Author Notification
     date: '2027-02-26'
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2026-12-14'
     found: true
     status: 200
@@ -639,7 +653,7 @@
     date: '2027-08-16'
     tz: AoE
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-06-06'
     found: true
     status: 200
@@ -666,7 +680,7 @@
     date: '2027-06-30'
     tz: AoE
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-04-28'
     found: false
     status: 200
@@ -689,7 +703,7 @@
   - label: Notification
     date: '2027-04-05'
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-01-21'
     found: true
     status: 200
@@ -750,7 +764,7 @@
   - label: Author Notification
     date: '2027-07-15'
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-04-14'
     found: true
     status: 200
@@ -786,7 +800,7 @@
     date: '2027-03-19'
     tz: AoE
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-01-25'
     found: false
     status: 200
@@ -854,11 +868,6 @@
     tz: AoE
   - label: Short Paper Notification
     date: '2026-12-18'
-  site_check:
-    'on': '2026-11-15'
-    date: '2026-11-17'
-    found: true
-    status: 200
 - name: CHI
   edition: 2028
   category: hci
@@ -884,12 +893,26 @@
   edition: 2027
   category: hci
   rank: A*
-  location: TBA
-  website: https://uist.acm.org/2026/
-  note: UIST 2026 closed 31 Mar 2026 and runs November 2 - 5, 2026 in GM Renaissance Center, Detroit, MI, USA. The 2027 call is not out yet.
+  location: VIECON - Vienna Congress & Convention Center, Vienna, Austria
+  website: https://uist.acm.org/2027/
+  note: Dates filled automatically from the ccf-deadlines dataset on 2026-11-22. Confirm on the official site before submitting.
   timeline:
+  - label: Abstract Deadline
+    date: '2027-03-31'
+    time: '23:59'
+    tz: AoE
   - label: Paper Submission
-    date: tba
+    date: '2027-04-07'
+    time: '23:59'
+    tz: AoE
+  flag: 🇦🇹
+  dates: October 27-29, 2027
+  source: ccf-deadlines
+  site_check:
+    'on': '2026-11-22'
+    date: '2027-04-07'
+    found: true
+    status: 200
 - name: ASSETS
   edition: 2027
   category: hci
@@ -928,7 +951,7 @@
   - label: Acceptance Notification
     date: '2027-03-19'
   site_check:
-    'on': '2026-11-15'
+    'on': '2026-11-22'
     date: '2027-01-18'
     found: true
     status: 200
