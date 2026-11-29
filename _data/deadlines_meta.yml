@@ -1,9 +1,9 @@
 # Written by scripts/update_deadlines.py. Do not edit.
-updated: '2026-11-22'
+updated: '2026-11-29'
 conferences: 60
 from_ccfddl: 3
 site_checked: 18
-site_found: 14
+site_found: 13
 changes:
 - 'WWW: 2027 -> 2027, next stage Rebuttal Deadline on 2026-12-20'
 - 'ICML: 2027 -> 2027, next stage Abstract Deadline on 2027-01-14'
