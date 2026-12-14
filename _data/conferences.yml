@@ -34,7 +34,7 @@
   - label: Author Registration
     date: '2027-03-05'
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-02-06'
     found: false
     status: 200
@@ -75,7 +75,7 @@
     time: '23:59'
     tz: PT
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-03-01'
     found: false
     status: 200
@@ -123,7 +123,7 @@
     date: '2027-05-14'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-04-16'
     found: true
     status: 200
@@ -215,7 +215,7 @@
     date: '2027-06-11'
     tz: PT
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-02-25'
     found: false
     status: 200
@@ -321,10 +321,10 @@
     date: '2027-06-05'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-03-05'
-    found: true
-    status: 200
+    found: false
+    error: URLError
 - name: ICME
   edition: 2027
   category: vision
@@ -344,7 +344,7 @@
     date: '2027-03-24'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2026-12-30'
     found: true
     status: 200
@@ -352,12 +352,30 @@
   edition: 2027
   category: vision
   rank: A
-  location: TBA
-  website: https://ieeevis.org/year/2026/welcome
-  note: IEEE VIS 2026 closed 31 Mar 2026 and runs November 9-13, 2026 in Boston, Massachusetts, USA. The 2027 call is not out yet.
+  location: Chicago, Illinois, USA
+  website: https://ieeevis.org/year/2027/welcome/
+  note: Dates filled automatically from the ccf-deadlines dataset on 2026-12-14. Confirm on the official site before submitting.
   timeline:
+  - label: Abstract Deadline
+    date: '2027-03-21'
+    time: '23:59'
+    tz: AoE
   - label: Paper Submission
-    date: tba
+    date: '2027-03-31'
+    time: '23:59'
+    tz: AoE
+  - label: Notification
+    date: '2027-07-15'
+    time: '23:59'
+    tz: AoE
+  flag: 🇺🇸
+  dates: November 7-12, 2027
+  source: ccf-deadlines
+  site_check:
+    'on': '2026-12-14'
+    date: '2027-03-31'
+    found: false
+    status: 200
 - name: ICLR
   edition: 2027
   category: aiml
@@ -407,7 +425,7 @@
     date: '2027-05-03'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-01-22'
     found: true
     status: 200
@@ -430,7 +448,7 @@
     date: '2027-04-21'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-01-11'
     found: true
     status: 200
@@ -468,7 +486,7 @@
     date: '2027-01-04'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-01-04'
     found: true
     status: 200
@@ -519,7 +537,7 @@
   - label: Acceptance Notification
     date: '2027-06-02'
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-02-09'
     found: true
     status: 200
@@ -593,7 +611,7 @@
     date: '2027-05-03'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-01-29'
     found: true
     status: 200
@@ -615,7 +633,7 @@
   - label: Author Notification
     date: '2027-02-26'
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2026-12-14'
     found: true
     status: 200
@@ -635,7 +653,7 @@
     date: '2027-08-16'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-06-06'
     found: true
     status: 200
@@ -662,7 +680,7 @@
     date: '2027-06-30'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-04-28'
     found: false
     status: 200
@@ -685,7 +703,7 @@
   - label: Notification
     date: '2027-04-05'
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-01-21'
     found: false
     status: 200
@@ -746,7 +764,7 @@
   - label: Author Notification
     date: '2027-07-15'
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-04-14'
     found: false
     status: 200
@@ -755,13 +773,28 @@
   category: aiml
   rank: A
   location: Eindhoven, The Netherlands
-  flag: 🇳🇱
   dates: August 30 - September 3, 2027
   website: https://ecmlpkdd.org/2027/
-  note: ECML-PKDD 2027 is confirmed for Eindhoven, The Netherlands, but the call for papers is not out yet.
+  note: Dates filled automatically from the ccf-deadlines dataset on 2026-12-14. Confirm on the official site before submitting.
   timeline:
-  - label: Paper Submission
-    date: tba
+  - label: Abstract Deadline
+    date: '2027-03-05'
+    time: '23:59'
+    tz: AoE
+  - label: Paper Submission (Research track)
+    date: '2027-03-12'
+    time: '23:59'
+    tz: AoE
+  - label: Notification
+    date: '2027-05-26'
+    time: '23:59'
+    tz: AoE
+  source: ccf-deadlines
+  site_check:
+    'on': '2026-12-14'
+    date: '2027-03-12'
+    found: false
+    status: 200
 - name: GECCO
   edition: 2027
   category: aiml
@@ -782,7 +815,7 @@
     date: '2027-03-19'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-01-25'
     found: false
     status: 200
@@ -810,14 +843,34 @@
   edition: 2027
   category: aiml
   rank: A
-  location: Honolulu, Hawaii, USA
+  location: Honolulu, O‘ahu, Hawaii, USA
   flag: 🇺🇸
   dates: August 23-27, 2027
   website: https://recsys.acm.org/recsys27/
-  note: RecSys 2027 is confirmed for Honolulu but has not posted deadlines. RecSys 2026 closed 21 Apr 2026.
+  note: Dates filled automatically from the ccf-deadlines dataset on 2026-12-14. Confirm on the official site before submitting.
   timeline:
+  - label: Abstract Deadline
+    date: '2027-04-01'
+    time: '23:59'
+    tz: AoE
   - label: Paper Submission
-    date: tba
+    date: '2027-04-08'
+    time: '23:59'
+    tz: AoE
+  - label: Rebuttal Deadline
+    date: '2027-05-20'
+    time: '23:59'
+    tz: AoE
+  - label: Notification
+    date: '2027-06-24'
+    time: '23:59'
+    tz: AoE
+  source: ccf-deadlines
+  site_check:
+    'on': '2026-12-14'
+    date: '2027-04-08'
+    found: false
+    status: 200
 - name: SDM
   edition: 2027
   category: aiml
@@ -887,9 +940,9 @@
     date: '2027-04-07'
     tz: AoE
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-04-07'
-    found: true
+    found: false
     status: 200
 - name: ASSETS
   edition: 2027
@@ -929,9 +982,9 @@
   - label: Acceptance Notification
     date: '2027-03-19'
   site_check:
-    'on': '2026-12-06'
+    'on': '2026-12-14'
     date: '2027-01-18'
-    found: true
+    found: false
     status: 200
 - name: HICSS
   edition: 2028

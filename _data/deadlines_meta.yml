@@ -1,8 +1,11 @@
 # Written by scripts/update_deadlines.py. Do not edit.
-updated: '2026-12-06'
+updated: '2026-12-14'
 conferences: 60
-from_ccfddl: 0
-site_checked: 19
-site_found: 12
-changes: []
+from_ccfddl: 3
+site_checked: 22
+site_found: 9
+changes:
+- 'IEEE VIS: 2027 -> 2027, next stage Abstract Deadline on 2027-03-21'
+- 'ECML-PKDD: 2027 -> 2027, next stage Abstract Deadline on 2027-03-05'
+- 'RecSys: 2027 -> 2027, next stage Abstract Deadline on 2027-04-01'
 disagreements: []
