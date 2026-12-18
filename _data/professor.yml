@@ -3,7 +3,7 @@ name_ko: 김성호
 name_hanja: 金聖浩
 title: Professor
 title_ko: 교수
-photo: sungho-kim.webp
+photo: sungho-kim.jpg
 phone: 053-810-3530
 office_en: Room 104, Electrical Engineering Building (E-22), 280 Daehak-ro, Gyeongsan-si, Gyeongsangbuk-do
 office_ko: 경상북도 경산시 대학로 280 E-22 전기관 104호
@@ -20,14 +20,14 @@ links:
 scholar:
   user: 3TptC38AAAAJ
   url: https://scholar.google.com/citations?user=3TptC38AAAAJ&hl=en&oi=ao
-  updated: '2026-10-21'
+  updated: '2026-12-18'
   since_year: 2021
-  citations_all: 2822
-  citations_since: 1581
+  citations_all: 2899
+  citations_since: 1648
   h_index_all: 27
   h_index_since: 20
-  i10_index_all: 66
-  i10_index_since: 36
+  i10_index_all: 68
+  i10_index_since: 40
   by_year:
   - year: 2019
     citations: 150
@@ -38,13 +38,13 @@ scholar:
   - year: 2022
     citations: 189
   - year: 2023
-    citations: 256
+    citations: 257
   - year: 2024
     citations: 273
   - year: 2025
-    citations: 401
+    citations: 394
   - year: 2026
-    citations: 250
+    citations: 322
 career:
 - start: "2026.10"
   kind: research
