@@ -3,6 +3,19 @@
 # year, and either authors/title/venue (with optional url) or the verbatim citation in `text`.
 # Add new papers at the top of the matching year.
 - region: international
+  type: conference
+  year: 2027
+  authors: Ganesan Nagabushnam*, Anusha Ganesan*, Sungho Kim
+  title: 'Hy-MiCRL: Hybrid Reinforcement Learning for Mixed-Criticality Task Scheduling with Selective Preemption in IoT-Fog Networks'
+  venue: 'ACM/SIGAPP Symposium on Applied Computing (SAC), 2027 (Accepted)'
+- region: international
+  type: journal
+  year: 2026
+  authors: Anusha Ganesan, Ganesan Nagabushnam, Sungho Kim
+  title: 'Signal-to-noise ratio enhancement in multi-modal heart rate estimation: A review of taxonomy and the robustness paradox'
+  venue: 'Biomedical Signal Processing and Control, 133, 111962, 2026. DOI: 10.1016/j.bspc.2026.111962'
+  url: 'https://doi.org/10.1016/j.bspc.2026.111962'
+- region: international
   type: journal
   year: 2026
   authors: Wonjong Lee, Ilhan Sin, Eunjae Ha, Heejo Woo, Sungho Kim*
@@ -21,7 +34,7 @@
   year: 2026
   authors: Huanheng Zhang, Soon Kwon, Sungho Kim
   title: Mitigating Token Role Drift under Occlusion with No Inference Overhead for Compositional-Token Pose Estimation
-  venue: Neurocomputing, 693, 133857, 2026
+  venue: 'Neurocomputing, 693, 133857, 2026. DOI: 10.1016/j.neucom.2026.133857'
   url: 'https://www.sciencedirect.com/science/article/abs/pii/S0925231226012543'
 - region: international
   type: journal
@@ -112,6 +125,12 @@
   authors: 김은엽, 허석행, 조용진, 방혜원, 김성호. (2026)
   title: CNN과 Transformer를 결합한 하이브리드 딥러닝 기반의 가시광–근적외선 초분광 영상 가스 식별 연구
   venue: '제어로봇시스템학회 논문지, 32(3), 337-344. DOI: 10.5302/J.ICROS.2026.25.0334'
+- region: domestic
+  type: conference
+  year: 2026
+  authors: Muhammad Ihsan, Sungho Kim
+  title: 'Training-Free Task-Conditioned Functional Part Reasoning and Segmentation with Vision-Language Models for Robotic Grasping'
+  venue: '2026 대한전자공학회 차세대 AI·반도체·ICT 학술대회 (IEIE), Kyungpook National University, Daegu, Korea, Dec. 21, 2026 (Accepted)'
 - region: domestic
   type: conference
   year: 2026
@@ -214,6 +233,13 @@
   authors: 이동익, 김보민, 최현지, 김성호, 정남훈
   title: 적외선 영상 블라인드 초해상화를 위한 디퓨전 기반 복원 기법
   venue: 2026 한국군사과학기술학회 종합학술대회, 2026
+- region: international
+  type: journal
+  year: 2025
+  authors: Anusha Ganesan, Sungho Kim, Ganesan Nagabushnam
+  title: 'Adaptive fuzzy entropy optimization with opposition-based Archimedes search for robust multilevel image segmentation'
+  venue: 'Applied Soft Computing, 185, 113943, 2025. DOI: 10.1016/j.asoc.2025.113943'
+  url: 'https://doi.org/10.1016/j.asoc.2025.113943'
 - region: international
   type: journal
   year: 2025
@@ -392,6 +418,13 @@
   authors: Anusha Ganesan, Sungho Kim
   title: 'Recent Advances in SNR Improvement Techniques for Heart Rate Extraction: A Survey'
   venue: ICROS, 2025
+- region: international
+  type: journal
+  year: 2024
+  authors: Anusha Ganesan, Anand Paul, Sungho Kim
+  title: 'Enhanced Bayesian Gaussian hidden Markov mixture clustering for improved knowledge discovery'
+  venue: 'Pattern Analysis and Applications, 27(4), 154, 2024. DOI: 10.1007/s10044-024-01374-w'
+  url: 'https://doi.org/10.1007/s10044-024-01374-w'
 - region: international
   type: journal
   year: 2024
