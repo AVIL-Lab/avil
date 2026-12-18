@@ -6,6 +6,12 @@
 #   ko    original caption   en  English translation
 #   photo file in assets/img/gallery/ (thumbnail: same name in gallery/thumbs/)
 #         optional for news_only entries: with no photo the News card is text-only
+- date: '2026-11-23'
+  when: 2026/11/23~11/26
+  tag: conference
+  ko: '<strong>Selim Sarowar</strong>, 영국 BMVC 2026 (Rank A) 학회에서 GaussVLA 논문 발표'
+  en: '<strong>Selim Sarowar</strong> presented GaussVLA at the BMVC 2026 Conference, United Kingdom (Rank A)'
+  photo: 2026-11-23-bmvc.png
 - date: '2026-11-13'
   when: 2026/11/13
   tag: contest

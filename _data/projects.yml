@@ -3,6 +3,22 @@
 #   title / title_ko, funder / funder_ko   English translation and Wix original
 #   start / end  YYYY-MM   period  duration text exactly as on Wix
 - status: current
+  title: Core Technology for AI-Based Heterogeneous Sensor Data Optimization and Lightweight Inference Engine (4-Pole 3-Special)
+  title_ko: AI 기반 이종 센서 데이터 최적화 처리 및 경량화 엔진 원천기술 (4극3특)
+  funder: Regional Specialization Program (4-Pole 3-Special, Pilot)
+  funder_ko: 4극3특 시범사업
+  start: 2026-10
+  end: 2027-03
+  period: 2026.10.01-2027.03.31 (Pilot; 2027-2029 Main)
+- status: current
+  title: One-Stop R&D Process Optimization Platform for On-Demand Autonomous Mobility
+  title_ko: 주문형 자율주행 모빌리티 R&D 프로세스 최적화 원스톱 플랫폼 개발
+  funder: FutureDrive
+  funder_ko: 퓨처드라이브(FutureDrive)
+  start: 2025-01
+  end: 2026-12
+  period: 2025-2026
+- status: current
   title: Advanced Robot Industry Professional Workforce Training Program
   title_ko: 첨단로봇산업 전문인력양성사업
   funder: Korea Institute for Robot Industry Advancement (KIRIA)
