@@ -121,7 +121,7 @@ description: "Research areas, themes and sensing modalities of the Advanced Visu
         <div class="theme__stats"><span><b class="mono">{{ n_pub }}</b> {% include t.html en="papers" ko="논문" %}</span><span><b class="mono">{{ mem.size }}</b> {% include t.html en="members" ko="구성원" %}</span></div>
         {%- if mem.size > 0 %}
         <ul class="theme__people">
-          {%- for m in mem %}<li><a href="{{ '/members/' | relative_url }}#{{ m.name | slugify }}" title="{{ m.name }}"><img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}" width="40" height="40" loading="lazy"></a></li>{% endfor %}
+          {%- for m in mem %}<li><a href="{{ '/members/' | relative_url }}#{{ m.name | slugify }}" title="{{ m.name }}">{% if m.photo and m.photo != "" %}<img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}" width="40" height="40" loading="lazy">{% else %}<span class="theme__initial" aria-hidden="true">{{ m.name | slice: 0 }}</span>{% endif %}</a></li>{% endfor %}
         </ul>
         {%- endif %}
         {%- if recent.size > 0 %}

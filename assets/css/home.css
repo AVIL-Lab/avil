@@ -263,6 +263,7 @@
 .domx__people a { display: flex; align-items: center; gap: 10px; padding: 5px; border-radius: 10px; border: 1px solid transparent; color: var(--text); }
 .domx__people a:hover { background: var(--surface); border-color: var(--line); text-decoration: none; }
 .domx__people img { width: 36px; height: 48px; object-fit: cover; border-radius: 8px; }
+.domx__people .domx__initial--rect { display: grid; place-items: center; width: 36px; height: 48px; border-radius: 8px; flex: none; font-size: .95rem; font-weight: 800; color: var(--d); }
 .domx__people span { display: flex; flex-direction: column; font-size: .76rem; color: var(--muted); line-height: 1.3; }
 .domx__people strong { font-size: .9rem; color: var(--ink); }
 @media (max-width: 1000px) {

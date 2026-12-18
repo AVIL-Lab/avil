@@ -38,7 +38,7 @@
     ko: >-
       EO, IR, 초분광, 편광, SAR, 레이더 센싱과 컴퓨터 비전을 융합한 국방 분야의 지능형 감시 및
       자동표적탐지/인식 연구.
-  members: [Haekang Song, Jungeun Park, Eunyeob Kim, Joseph Park, Ilhan Sin, Wonjong Lee, Bomin Kim, Dongik Lee, Hyeonji Choi]
+  members: [Haekang Song, Jungeun Park, Eunyeob Kim, Joseph Park, Ilhan Sin, Wonjong Lee, Bomin Kim, Dongik Lee, Hyeonji Choi, Sebin Jeong, Sookeun Kim]
   funders: [Agency for Defense Development, ADD Civil, ADD Maritime, Defense Acquisition, Hanwha, LIG Nex1, Samsung Thales, space security]
   match_venue: true
   words: [군사, defense, defence, 감시정찰, target, surveillance, maritime, ship, sea-based, coastal, naval, decoy, flare, military, camouflag, concealed, drone, uav, aerial, satellite, small object, man-made, pedestrian, night, fog, haze, low-light, 표적, 해상 표적, 해상 환경, 해상용, 해상 선박, 해상선박, 해상 소형, 선박, 수상감시, 해무, 함정, 기만, 감시, 은폐, 위장, 드론, 무인, 국방, 위성, 항공, 보행자, 안개, 저조도, 저시정]
@@ -96,7 +96,7 @@
       피지컬 슈퍼 인텔리전스를 향한 로보틱스 연구: 비전-언어-행동(VLA) 모델, 월드 모델, 에이전틱
       로보틱스, 체화 지능, 휴머노이드 로봇 지능. 모바일 양팔 매니퓰레이션을 위한 3D VLM 기반
       embodied AI와 피지컬 AI용 라이다 센싱을 포함.
-  core_team: [Selim Sarowar, Muhammad Ihsan, Taeung Kang, Tongjie Huo]
+  core_team: [Selim Sarowar, Muhammad Ihsan, Taeung Kang, Tongjie Huo, Huanheng Zhang, Minjeong Kim, Inyoung Hong]
   funders: [Korea Institute for Robot Industry Advancement]
   words: [vision-language-action, world model, embodied, physical ai, manipulat, grasp, robot, humanoid, bimanual, agentic, 6d pose, 6dof, pose estimation, mobile manipulator, sim-to-real, agent, language model, llava, 3d object, lidar, 로봇, 파지, 매니퓰레이, 에이전트, 자세 추정, 피지컬, 양팔, 라이다, 휴머노이드]
   acronyms: [VLA, VLM, LLM, 6D]
@@ -186,7 +186,7 @@
     ko: >-
       라이프로그용 멀티모달 언택트센싱 선도연구센터(RLRC)를 중심으로, 생체정보를 비접촉으로 측정하는
       하드웨어와 소프트웨어를 개발하고 임상연구로 검증하는 의료 분야 연구.
-  members: [Uday Debnath, Sreya Deb Srestha, Tanvir Ahmmed, Nur Nahar Queen, Anusha Ganesan, Alnaasan Manar]
+  members: [Uday Debnath, Sreya Deb Srestha, Tanvir Ahmmed, Nur Nahar Queen, Anusha Ganesan, Alnaasan Manar, Hyeongwon Jeon]
   team_heading: core
   funders: []
   match_venue: true

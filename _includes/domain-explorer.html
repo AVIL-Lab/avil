@@ -51,7 +51,7 @@
           {%- for n in team_names %}
           {%- assign m = all_members | where: "name", n | first -%}
           {%- if m %}
-          <li><a href="{{ '/members/' | relative_url }}#{{ m.name | slugify }}"><img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="" width="44" height="44" loading="lazy"><span>{{ m.name }}</span></a></li>
+          <li><a href="{{ '/members/' | relative_url }}#{{ m.name | slugify }}">{% if m.photo and m.photo != "" %}<img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="" width="44" height="44" loading="lazy">{% else %}<span class="domx__initial" aria-hidden="true">{{ m.name | slice: 0 }}</span>{% endif %}<span>{{ m.name }}</span></a></li>
           {%- else %}
           <li><span class="domx__chip"><span class="domx__initial" aria-hidden="true">{{ n | slice: 0 }}</span><span>{{ n }}</span></span></li>
           {%- endif %}
@@ -126,7 +126,7 @@
         {%- if smem.size > 0 %}
         <ul class="domx__people">
           {%- for m in smem %}
-          <li><a href="{{ '/members/' | relative_url }}#{{ m.name | slugify }}"><img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="" width="36" height="48" loading="lazy"><span><strong>{{ m.name }}</strong>{% include role-label.html role=m.role %}</span></a></li>
+          <li><a href="{{ '/members/' | relative_url }}#{{ m.name | slugify }}">{% if m.photo and m.photo != "" %}<img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="" width="36" height="48" loading="lazy">{% else %}<span class="domx__initial domx__initial--rect" aria-hidden="true">{{ m.name | slice: 0 }}</span>{% endif %}<span><strong>{{ m.name }}</strong>{% include role-label.html role=m.role %}</span></a></li>
           {%- endfor %}
         </ul>
         {%- else %}<p class="muted">{% include t.html en="No current member listed yet." ko="해당 구성원이 없습니다." %}</p>{% endif %}

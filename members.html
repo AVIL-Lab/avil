@@ -63,7 +63,7 @@ description: "Current members and alumni of the Advanced Visual Intelligence Lab
       <div class="member-grid">
         {%- for m in group %}
         <article class="member card card--hover reveal" id="{{ m.name | slugify }}" data-role="{{ m.role }}" data-search="{{ m.name | downcase }} {{ m.name_ko }} {{ m.interests | join: ' ' | downcase }}{% if m.email %} {{ m.email | downcase }}{% endif %}" data-interests="{{ m.interests | join: '|' | downcase }}">
-          <div class="member__photo"><img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="Photo of {{ m.name }}" width="360" height="480" loading="lazy"></div>
+          <div class="member__photo">{% if m.photo and m.photo != "" %}<img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="Photo of {{ m.name }}" width="360" height="480" loading="lazy">{% else %}<div class="member__placeholder" aria-hidden="true">{{ m.name | slice: 0 }}</div>{% endif %}</div>
           <div class="member__body">
             <p class="member__role">{% include role-label.html role=m.role %}</p>
             <h3 class="member__name">{{ m.name }}{% if m.name_ko %} <span lang="ko">{{ m.name_ko }}</span>{% endif %}</h3>
@@ -93,7 +93,7 @@ description: "Current members and alumni of the Advanced Visual Intelligence Lab
             <div class="about-dialog__inner">
               <button type="button" class="about-dialog__close" data-about-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
               <header class="about-dialog__head">
-                <img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="" width="96" height="128" loading="lazy">
+                {% if m.photo and m.photo != "" %}<img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="" width="96" height="128" loading="lazy">{% else %}<div class="about-dialog__placeholder" aria-hidden="true">{{ m.name | slice: 0 }}</div>{% endif %}
                 <div>
                   <p class="about-dialog__role">{% include role-label.html role=m.role %}</p>
                   <h3 class="about-dialog__name" id="about-{{ m.name | slugify }}-title">{{ m.name }}{% if m.name_ko %} <span lang="ko">{{ m.name_ko }}</span>{% endif %}</h3>

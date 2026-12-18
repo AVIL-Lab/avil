@@ -79,6 +79,7 @@
 .member:target { box-shadow: 0 0 0 3px var(--brand), var(--shadow); }
 .member__photo { aspect-ratio: 3 / 4; background: var(--surface-2); overflow: hidden; max-height: 300px; }
 .member__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transition: transform .4s ease; }
+.member__placeholder { width: 100%; height: 100%; display: grid; place-items: center; background: var(--surface-2); color: var(--brand); font-size: 3rem; font-weight: 800; }
 .member:hover .member__photo img { transform: scale(1.04); }
 .member__body { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; flex: 1; }
 .member__role { margin: 0; font: 650 .7rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--brand); }
@@ -155,6 +156,7 @@ button.social { appearance: none; -webkit-appearance: none; font-family: inherit
 .about-dialog__close:hover { color: var(--ink); border-color: var(--line-strong); }
 .about-dialog__head { display: grid; grid-template-columns: 96px 1fr; gap: 18px; align-items: center; padding: 22px 60px 18px 22px; background: linear-gradient(135deg, var(--surface) 40%, var(--brand-soft)); border-bottom: 1px solid var(--line); }
 .about-dialog__head img { width: 96px; height: 128px; object-fit: cover; object-position: 50% 25%; border-radius: 12px; }
+.about-dialog__placeholder { width: 96px; height: 128px; border-radius: 12px; display: grid; place-items: center; background: var(--surface-2); color: var(--brand); font-size: 2rem; font-weight: 800; }
 .about-dialog__role { margin: 0 0 4px; font: 650 .7rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--brand); }
 .about-dialog__name { margin: 0 0 8px; font-size: 1.35rem; }
 .about-dialog__name span { font-weight: 500; color: var(--muted); font-size: 1rem; }
@@ -163,4 +165,4 @@ button.social { appearance: none; -webkit-appearance: none; font-family: inherit
 .about-dialog__body strong { color: var(--ink); }
 .about-dialog__foot { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 22px 18px; border-top: 1px solid var(--line); }
 .about-dialog__foot .social { flex: 0 0 auto; padding: 0 12px; }
-@media (max-width: 520px) { .about-dialog__head { grid-template-columns: 72px 1fr; padding-right: 54px; } .about-dialog__head img { width: 72px; height: 96px; } }
+@media (max-width: 520px) { .about-dialog__head { grid-template-columns: 72px 1fr; padding-right: 54px; } .about-dialog__head img, .about-dialog__placeholder { width: 72px; height: 96px; } }

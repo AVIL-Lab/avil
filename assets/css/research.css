@@ -48,7 +48,8 @@
 .theme__people { display: flex; flex-wrap: wrap; list-style: none; margin: 0 0 12px; padding: 0; }
 .theme__people li { margin-right: -8px; }
 .theme__people img { width: 40px; height: 40px; object-fit: cover; object-position: 50% 25%; border-radius: 50%; border: 2px solid var(--surface); transition: transform .15s; }
-.theme__people a:hover img { transform: translateY(-3px); }
+.theme__initial { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--surface); background: var(--surface-2); color: var(--brand); font-size: .95rem; font-weight: 800; transition: transform .15s; }
+.theme__people a:hover img, .theme__people a:hover .theme__initial { transform: translateY(-3px); }
 .theme h4 { margin: 10px 0 6px; font: 650 .7rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .theme__list { list-style: none; margin: 0; padding: 0; }
 .theme__list li { padding: 6px 0; border-bottom: 1px dashed var(--line); font-size: .88rem; }
